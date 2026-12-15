@@ -1,0 +1,190 @@
+/* BiciMarket - estilos principales */
+:root {
+  --dark: #17211d;
+  --lime: #c8f169;
+  --lime-dark: #b4e34d;
+  --muted: #6b746f;
+  --surface: #f5f7f3;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--dark);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #fff;
+}
+.navbar { padding: 16px 0; }
+.navbar-brand { letter-spacing: -.5px; }
+.brand-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  margin-right: 5px;
+  color: var(--dark);
+  background: var(--lime);
+  border-radius: 9px;
+  font-weight: 900;
+}
+.btn-lime {
+  color: var(--dark);
+  background: var(--lime);
+  border: 1px solid var(--lime);
+  border-radius: 10px;
+  font-weight: 700;
+  padding: 10px 17px;
+}
+.btn-lime:hover, .btn-lime:focus {
+  color: var(--dark);
+  background: var(--lime-dark);
+  border-color: var(--lime-dark);
+}
+.hero {
+  padding: 86px 0 78px;
+  background: linear-gradient(120deg, #f5f8f1 0%, #edf3e7 100%);
+  overflow: hidden;
+}
+.eyebrow {
+  display: inline-block;
+  color: #687b4b;
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  margin-bottom: 13px;
+}
+.hero h1 {
+  max-width: 590px;
+  font-size: clamp(2.7rem, 5vw, 4.6rem);
+  line-height: 1.04;
+  letter-spacing: -3px;
+  font-weight: 850;
+}
+.hero h1 span { color: #789c39; }
+.hero-copy {
+  max-width: 480px;
+  margin: 22px 0;
+  color: #657069;
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+.hero-image-wrap { position: relative; padding: 10px 0 10px 20px; }
+.hero-image {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 24px;
+  box-shadow: 0 25px 60px #1c30231c;
+}
+.image-note {
+  position: absolute;
+  left: 0;
+  bottom: 28px;
+  padding: 13px 18px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 30px #17211d18;
+  font-size: .88rem;
+  font-weight: 700;
+}
+.note-dot, .toast-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #8fc33f;
+}
+.hero-stats { display: flex; gap: 30px; margin-top: 40px; }
+.hero-stats div { display: flex; align-items: baseline; gap: 5px; }
+.hero-stats strong { font-size: 1.35rem; }
+.hero-stats small { color: var(--muted); }
+.section-space { padding: 82px 0; }
+.section-heading h2, .how-section h2 {
+  font-size: clamp(2rem, 3vw, 2.7rem);
+  font-weight: 800;
+  letter-spacing: -1.3px;
+}
+.results-label {
+  padding: 8px 13px;
+  color: #657069;
+  background: var(--surface);
+  border-radius: 30px;
+  font-size: .85rem;
+}
+.filter-panel {
+  padding: 20px;
+  margin-bottom: 12px;
+  background: var(--surface);
+  border: 1px solid #e9eee5;
+  border-radius: 16px;
+}
+.form-label { font-size: .85rem; font-weight: 700; }
+.form-control, .form-select {
+  min-height: 44px;
+  border-color: #dfe5dc;
+  border-radius: 9px;
+  box-shadow: none !important;
+}
+.form-control:focus, .form-select:focus { border-color: #9abd5c; }
+.bike-card {
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid #edf0eb;
+  border-radius: 17px;
+  background: #fff;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.bike-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 35px #1b2a1d12;
+}
+.bike-image { width: 100%; height: 205px; object-fit: cover; background: #edf1e9; }
+.bike-card-body { padding: 19px; }
+.bike-topline { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.condition-badge {
+  padding: 6px 10px;
+  border-radius: 30px;
+  font-size: .7rem;
+  font-weight: 800;
+}
+.condition-new { color: #276348; background: #e2f5e9; }
+.condition-used { color: #8a5a1b; background: #fff0d9; }
+.bike-category { color: #7b847d; font-size: .76rem; }
+.bike-card h3 { margin: 14px 0 5px; font-size: 1.12rem; font-weight: 800; }
+.bike-location { color: #7b847d; font-size: .82rem; }
+.bike-price { margin: 14px 0; font-size: 1.35rem; font-weight: 850; }
+.bike-actions { display: flex; gap: 8px; }
+.bike-actions .btn { flex: 1; border-radius: 9px; font-size: .85rem; }
+.btn-outline-dark:hover { background: var(--dark); }
+.empty-state { padding: 65px 15px; text-align: center; color: var(--muted); }
+.empty-icon { font-size: 3rem; color: #9abd5c; }
+.empty-state h3 { color: var(--dark); font-weight: 800; }
+.how-section { background: var(--surface); }
+.step-card {
+  height: 100%;
+  padding: 28px;
+  border: 1px solid #e8ede3;
+  border-radius: 16px;
+  background: #fff;
+}
+.step-number { color: #89ad49; font-size: .8rem; font-weight: 900; letter-spacing: 1px; }
+.step-card h3 { margin: 20px 0 10px; font-weight: 800; }
+.step-card p { margin: 0; color: var(--muted); line-height: 1.7; }
+.footer { padding: 27px 0; color: #c5cec7; background: var(--dark); }
+.footer p { color: #c5cec7; }
+.modal-content { border: 0; border-radius: 18px; overflow: hidden; }
+.modal-header, .modal-footer { padding: 20px 24px; }
+.modal-body { padding: 10px 24px 24px; }
+.modal-title { font-weight: 800; }
+.toast { border-radius: 12px; box-shadow: 0 10px 35px #0002; }
+@media (max-width: 767px) {
+  .hero { padding: 58px 0; }
+  .hero h1 { letter-spacing: -1.8px; }
+  .hero-image { height: 270px; }
+  .hero-stats { gap: 16px; flex-wrap: wrap; }
+  .section-space { padding: 60px 0; }
+  .filter-panel { padding: 15px; }
+  .footer { text-align: center; }
+  .footer .container { justify-content: center !important; }
+}
